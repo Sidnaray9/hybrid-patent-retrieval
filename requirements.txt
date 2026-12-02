@@ -1,0 +1,11 @@
+pandas
+numpy
+lxml
+tqdm
+rank-bm25
+sentence-transformers
+torch
+faiss-cpu
+flask
+jupyter
+pytest

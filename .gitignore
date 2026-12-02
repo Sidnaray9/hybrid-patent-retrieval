@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.claude/
+
+# CLEF-IP is not redistributable: keep only the docs and the synthetic sample
+data/*
+!data/README.md
+!data/sample/
+results/
+*.index
+*.pkl
